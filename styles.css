@@ -1,0 +1,28 @@
+body {
+    margin: 100px;
+    
+}
+.img1 {
+    margin: auto;
+    width:150px;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+.card { 
+    margin: 0 auto;
+    width: 400px;
+    background-color: lightblue;
+    padding: 20px;
+    justify-content: space-around;
+    display: flex;
+    border: 2px black solid;
+    border-radius: 10px;
+}
+.info {
+    text-align: center;
+    margin: auto;
+}
+.border {
+    border: 1px solid black;
+    border-radius: 10px;
+}
